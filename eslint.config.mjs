@@ -1,0 +1,12 @@
+import nextCoreWebVitals from "eslint-config-next/core-web-vitals";
+import nextTypeScript from "eslint-config-next/typescript";
+
+const eslintConfig = [
+  {
+    ignores: [".next/**", ".codex/**", "design-system/**", "docs/**", "node_modules/**"],
+  },
+  ...nextCoreWebVitals,
+  ...nextTypeScript,
+];
+
+export default eslintConfig;

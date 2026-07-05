@@ -1,0 +1,17 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="48" fill="#EEF5E8"/>
+  <circle cx="160" cy="120" r="56" fill="#FDE7A1"/>
+  <circle cx="680" cy="150" r="38" fill="#D9EDD5"/>
+  <rect x="80" y="360" width="640" height="140" rx="70" fill="#D6E7CD"/>
+  <ellipse cx="408" cy="282" rx="150" ry="116" fill="#4F8A5B"/>
+  <ellipse cx="408" cy="250" rx="106" ry="82" fill="#FFFFFF"/>
+  <circle cx="344" cy="246" r="12" fill="#1F2933"/>
+  <circle cx="472" cy="246" r="12" fill="#1F2933"/>
+  <path d="M408 260C422 260 434 272 434 286C434 300 422 312 408 312C394 312 382 300 382 286C382 272 394 260 408 260Z" fill="#F2C94C"/>
+  <path d="M344 192L302 136C294 124 302 108 316 108H352C364 108 372 122 366 132L344 192Z" fill="#4F8A5B"/>
+  <path d="M472 192L514 136C522 124 514 108 500 108H464C452 108 444 122 450 132L472 192Z" fill="#4F8A5B"/>
+  <path d="M370 344C388 360 428 360 446 344" stroke="#1F2933" stroke-width="10" stroke-linecap="round"/>
+  <text x="400" y="550" text-anchor="middle" fill="#2F5F3B" font-family="Arial, sans-serif" font-size="34" font-weight="700">
+    Random Animal
+  </text>
+</svg>
